@@ -1,0 +1,5 @@
+.DS_Store
+Thumbs.db
+
+# Markdown lint cache
+.rumdl_cache/
